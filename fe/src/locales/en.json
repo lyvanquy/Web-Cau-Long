@@ -1,0 +1,1817 @@
+{
+  "header": {
+    "brand": "BadmintonShop",
+    "navigation": {
+      "home": "Home",
+      "shop": "Shop",
+      "categories": "Categories",
+      "deals": "Deals",
+      "about": "About",
+      "newArrivals": "New Arrivals",
+      "bestSellers": "Best Sellers",
+      "contact": "Contact"
+    },
+    "actions": {
+      "search": "Search",
+      "searchPlaceholder": "Search products...",
+      "userAccount": "User account",
+      "shoppingCart": "Shopping cart",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "toggleTheme": "Toggle theme",
+      "changeLanguage": "Change language"
+    },
+    "language": {
+      "vietnamese": "Tiếng Việt",
+      "english": "English",
+      "current": "en"
+    },
+    "dropdown": {
+      "profile": "Profile",
+      "profileDesc": "Manage your personal information",
+      "orders": "Orders",
+      "ordersDesc": "Track your orders",
+      "wishlist": "Wishlist",
+      "adminPanel": "Administrator",
+      "adminPanelDesc": "Admin dashboard",
+      "adminRole": "Administrator",
+      "logout": "Logout",
+      "logoutDesc": "Sign out of your account"
+    }
+  },
+  "homepage": {
+    "hero": {
+      "title": "Discover Amazing Products for Your Lifestyle",
+      "subtitle": "Shop the latest trends and innovations with unbeatable prices and quality.",
+      "shopNow": "Shop Now",
+      "browseCategories": "Browse Categories",
+      "imageAlt": "Modern shopping mall with people",
+      "slides": {
+        "shopping": {
+          "title": "Professional Badminton Equipment",
+          "subtitle": "From premium rackets to specialized shoes - Everything for your badminton passion",
+          "badge": "🏸 Badminton Pro"
+        },
+        "fashion": {
+          "title": "Premium Badminton Apparel",
+          "subtitle": "Specialized sportswear collection from leading brands for court performance",
+          "badge": "👕 Sportswear"
+        },
+        "badminton": {
+          "title": "Accessories & Badminton Shoes",
+          "subtitle": "Racket bags, professional shoes and essential accessories for every player",
+          "badge": "👟 Accessories"
+        }
+      },
+      "buttons": {
+        "shopNow": "Shop now",
+        "browseCategories": "Browse categories"
+      },
+      "features": {
+        "fastDelivery": {
+          "title": "Fast delivery",
+          "subtitle": "Within 24h"
+        },
+        "highQuality": {
+          "title": "High quality",
+          "subtitle": "100% guaranteed"
+        },
+        "warranty": {
+          "title": "Warranty",
+          "subtitle": "12 months"
+        },
+        "shipping": {
+          "title": "NATIONWIDE Shipping",
+          "subtitle": "Cash on delivery available"
+        },
+        "quality": {
+          "title": "Quality Guaranteed",
+          "subtitle": "100% authentic products"
+        },
+        "payment": {
+          "title": "Convenient PAYMENT",
+          "subtitle": "Multiple payment methods"
+        },
+        "exchange": {
+          "title": "Product Exchange",
+          "subtitle": "if product is defective"
+        }
+      },
+      "stats": {
+        "products": "Products",
+        "customers": "Customers",
+        "satisfaction": "Satisfaction",
+        "support": "Support"
+      },
+      "promotions": {
+        "discount": "-50%",
+        "freeShip": "Free ship"
+      }
+    },
+    "featuredProducts": {
+      "title": "Featured Products",
+      "viewAll": "View All"
+    },
+    "categories": {
+      "title": "Shop by Category",
+      "productsCount": "Products"
+    },
+    "promotion": {
+      "badge": "Limited Time Offer",
+      "title": "Get 20% Off on All New Arrivals",
+      "description": "Discover our latest collection and enjoy exclusive discounts on selected items. Use promo code",
+      "promoCode": "NEWSEASON",
+      "atCheckout": "at checkout.",
+      "shopNewArrivals": "Shop New Arrivals",
+      "imageAlt": "Special offer - Woman with shopping bags"
+    },
+    "newsletter": {
+      "title": "Subscribe to Our Newsletter",
+      "description": "Stay updated with our latest products, exclusive offers, and shopping tips.",
+      "emailPlaceholder": "Your email address",
+      "subscribe": "Subscribe",
+      "backgroundAlt": "Shopping pattern background"
+    }
+  },
+  "serviceBanner": {
+    "shipping": {
+      "title": "NATIONWIDE Shipping",
+      "subtitle": "Cash on delivery available"
+    },
+    "quality": {
+      "title": "Quality Guaranteed",
+      "subtitle": "100% authentic products"
+    },
+    "payment": {
+      "title": "Convenient PAYMENT",
+      "subtitle": "Multiple payment methods"
+    },
+    "exchange": {
+      "title": "Product Exchange",
+      "subtitle": "if product is defective"
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In to Your Account",
+      "subtitle": "Sign in to your account to continue",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "your.email@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "••••••••",
+      "forgotPassword": "Forgot password?",
+      "signInButton": "Sign In",
+      "noAccount": "Don't have an account?",
+      "signUpLink": "Sign up",
+      "validation": {
+        "emailRequired": "Email is required",
+        "emailInvalid": "Email is invalid",
+        "passwordRequired": "Password is required",
+        "passwordMinLength": "Password must be at least 6 characters"
+      },
+      "errors": {
+        "invalidCredentials": "Invalid email or password"
+      }
+    },
+    "register": {
+      "title": "Create New Account",
+      "subtitle": "Sign up to become a member",
+      "benefits": "and get exclusive offers",
+      "loading": "Creating account...",
+      "firstNameLabel": "First Name *",
+      "firstNamePlaceholder": "Enter your first name",
+      "lastNameLabel": "Last Name *",
+      "lastNamePlaceholder": "Enter your last name",
+      "emailLabel": "Email *",
+      "emailPlaceholder": "Enter your email address",
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "Enter phone number (optional)",
+      "passwordLabel": "Password *",
+      "passwordPlaceholder": "Minimum 6 characters",
+      "confirmPasswordLabel": "Confirm Password *",
+      "confirmPasswordPlaceholder": "Re-enter password",
+      "signUpButton": "Create Account",
+      "hasAccount": "Already have an account?",
+      "signInLink": "Sign in now",
+      "terms": {
+        "agree": "I agree to the",
+        "service": "Terms of Service",
+        "and": "and",
+        "privacy": "Privacy Policy"
+      },
+      "success": {
+        "message": "Registration successful. Please check your email to verify your account.",
+        "redirect": "You will be redirected to login page in",
+        "seconds": "seconds"
+      },
+      "errors": {
+        "registerFailed": "Registration failed. Please try again!"
+      },
+      "validation": {
+        "firstNameRequired": "First name is required",
+        "lastNameRequired": "Last name is required",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Email is invalid",
+        "passwordRequired": "Password is required",
+        "passwordMinLength": "Password must be at least 6 characters",
+        "confirmPasswordRequired": "Please confirm your password",
+        "confirmPasswordMismatch": "Passwords do not match"
+      },
+      "errors": {
+        "registrationFailed": "Registration failed. Please try again."
+      }
+    },
+    "welcome": {
+      "title": "Welcome back!",
+      "message": "Hello {{name}}, you have successfully signed in."
+    },
+    "forgotPassword": {
+      "title": "Forgot Password",
+      "subtitle": "Enter your email and we'll send you a reset link",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "your.email@example.com",
+      "sendResetLinkButton": "Send Reset Link",
+      "backToLogin": "Back to login",
+      "successMessage": "Password reset link has been sent to your email",
+      "validation": {
+        "emailRequired": "Email is required",
+        "emailInvalid": "Email is invalid"
+      },
+      "errors": {
+        "emailNotFound": "No account found with this email",
+        "sendFailed": "Failed to send email. Please try again."
+      }
+    },
+    "resetPassword": {
+      "title": "Reset Password",
+      "subtitle": "Enter your new password",
+      "passwordLabel": "New Password",
+      "passwordPlaceholder": "••••••••",
+      "confirmPasswordLabel": "Confirm New Password",
+      "confirmPasswordPlaceholder": "••••••••",
+      "resetPasswordButton": "Reset Password",
+      "backToLogin": "Back to login",
+      "successMessage": "Password has been reset successfully",
+      "validation": {
+        "passwordRequired": "Password is required",
+        "passwordMinLength": "Password must be at least 6 characters",
+        "confirmPasswordRequired": "Please confirm your password",
+        "passwordsNotMatch": "Passwords do not match"
+      },
+      "errors": {
+        "invalidToken": "Reset link is invalid or expired",
+        "resetFailed": "Failed to reset password. Please try again."
+      }
+    },
+    "facebook": {
+      "loginButton": "Continue with Facebook",
+      "connecting": "Connecting...",
+      "errors": {
+        "loginFailed": "Facebook login failed",
+        "tokenInvalid": "Invalid Facebook token",
+        "emailRequired": "Email from Facebook is required",
+        "cancelled": "Facebook login was cancelled"
+      }
+    }
+  },
+  "chat": {
+    "title": "AI Shopping Assistant",
+    "greeting": "Hello! I'm your AI shopping assistant. How can I help you today?",
+    "greetingWithName": "Hello {{name}}! I'm your AI shopping assistant. How can I help you today?",
+    "typing": "Typing...",
+    "placeholder": "Need any help?",
+    "typeSomething": "Type your question...",
+    "send": "Send",
+    "openChat": "Open chat",
+    "closeChat": "Close chat",
+    "close": "Close",
+    "expand": "Expand",
+    "minimize": "Minimize",
+    "suggestions": {
+      "findProducts": "Find new products",
+      "viewPromotions": "View promotions",
+      "howToOrder": "How to order",
+      "returnPolicy": "Return policy",
+      "tryAgain": "Try again",
+      "contactSupport": "Contact support"
+    },
+    "responses": {
+      "productSearch": "I found some products matching \"{{query}}\". You might be interested in:\n\n1. Unisex cotton t-shirt - $12.99\n2. Slim fit jeans - $24.99\n3. Sports sneakers - $34.99\n\nWhich product would you like to see details for?",
+      "orderHelp": "To place an order on our website, you can follow these steps:\n\n1. Choose the product you want to buy\n2. Add to cart\n3. Proceed to checkout\n4. Fill in shipping information\n5. Choose payment method\n6. Confirm order\n\nWhich step do you need more help with?",
+      "returnPolicy": "Our return policy:\n\n- Return period: within 7 days of receiving the item\n- Product must have original tags and be unused\n- Must have purchase receipt\n- Return shipping costs are paid by customer\n\nDo you need more information about our return policy?",
+      "general": "Thank you for contacting us. I'm an AI shopping assistant, I can help you with:\n\n- Product search\n- Order guidance\n- Return policy information\n- Answering frequently asked questions\n\nWhat can I help you with?"
+    },
+    "errors": {
+      "general": "Sorry, I encountered an issue processing your request. Please try again later.",
+      "timeout": "Request took too long. Using sample response.",
+      "notFound": "Cannot connect to AI service. Using sample response.",
+      "tooManyRequests": "Too many requests. Please try again in a few minutes.",
+      "serverError": "AI service is temporarily unavailable. Please try again later."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add": "Add",
+    "view": "View",
+    "close": "Close",
+    "clear": "Clear",
+    "recentSearches": "Recent searches",
+    "noResults": "No results found",
+    "viewAllResults": "View all results",
+    "noRecentSearches": "No recent searches",
+    "errorOccurred": "An error occurred"
+  },
+  "unauthorized": {
+    "title": "Access Denied",
+    "message": "You don't have permission to access this page. Please login with the appropriate account or contact your administrator.",
+    "goHome": "Go Home",
+    "login": "Login"
+  },
+
+  "cart": {
+    "title": "Your Shopping Cart",
+    "emptyCart": {
+      "title": "Your cart is empty",
+      "message": "Looks like you haven't added any products to your cart yet.",
+      "startShopping": "Start Shopping"
+    },
+    "cartItems": "Cart Items",
+    "clearCart": "Clear cart",
+    "clearCartConfirm": "Are you sure you want to remove all items from your cart?",
+    "clearCartModal": {
+      "title": "Clear Cart",
+      "message": "Are you sure you want to remove all {{count}} items from your cart? This action cannot be undone.",
+      "confirm": "Clear All"
+    },
+    "orderSummary": "Order Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "tax": "Tax",
+    "total": "Total",
+    "proceedToCheckout": "Proceed to Checkout",
+    "continueShopping": "Continue Shopping",
+    "syncedWithAccount": "Cart is synced with your account",
+    "savedOnServer": "Cart is saved on server",
+    "savedLocally": "Cart is saved on your device",
+    "benefits": {
+      "freeShipping": "Free shipping on orders over $50",
+      "secureCheckout": "Secure checkout",
+      "returnPolicy": "30-day return policy"
+    },
+    "notifications": {
+      "cleared": "All items have been removed from your cart",
+      "serverError": "Could not clear cart on server. Local cart has been cleared.",
+      "loadError": "Could not load cart from server. Using local data."
+    }
+  },
+
+  "checkout": {
+    "title": "Checkout",
+    "shippingAddress": "Shipping Address",
+    "emptyCart": {
+      "title": "Your cart is empty",
+      "message": "Add some items to your cart before proceeding to checkout.",
+      "continueShopping": "Continue Shopping",
+      "redirectMessage": "You have been redirected to the shop because your cart is empty."
+    },
+    "shippingInfo": {
+      "title": "Shipping Information",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "address": "Address",
+      "city": "City",
+      "state": "State/Province",
+      "zipCode": "ZIP/Postal Code",
+      "country": "Country"
+    },
+    "countries": {
+      "US": "United States",
+      "CA": "Canada",
+      "UK": "United Kingdom",
+      "AU": "Australia",
+      "DE": "Germany",
+      "FR": "France",
+      "VN": "Vietnam"
+    },
+    "shippingMethod": {
+      "title": "Shipping Method",
+      "standard": "Standard shipping (3-5 business days)",
+      "express": "Express shipping (1-2 business days)",
+      "free": "Free shipping (5-7 business days)",
+      "freeLabel": "Free"
+    },
+    "paymentMethod": {
+      "title": "Payment Method",
+      "selectLabel": "Select Payment Method",
+      "creditCard": "Credit Card",
+      "sepayQR": "Bank Transfer",
+      "cashOnDelivery": "Cash on Delivery",
+      "paypal": "PayPal"
+    },
+    "creditCard": {
+      "cardNumber": "Card Number",
+      "cardNumberPlaceholder": "1234 5678 9012 3456",
+      "nameOnCard": "Name on Card",
+      "expiryDate": "Expiry Date",
+      "expiryPlaceholder": "MM/YY",
+      "cvc": "CVC",
+      "cvcPlaceholder": "123"
+    },
+    "paypal": {
+      "redirectMessage": "You will be redirected to PayPal to complete your payment.",
+      "createOrderFirst": "Please create your order before proceeding to PayPal payment.",
+      "completePayment": "Complete payment with PayPal",
+      "loading": "Loading PayPal...",
+      "loadError": "Could not load PayPal. Please try again later.",
+      "paymentError": "An error occurred while processing your PayPal payment. Please try again.",
+      "adBlockerDetected": "It seems an ad blocker is preventing PayPal from loading.",
+      "disableAdBlocker": "Please disable your ad blocker for this website.",
+      "allowPayPalDomain": "Or allow 'paypal.com' domain in your ad blocker settings.",
+      "refreshPage": "Then refresh the page and try again.",
+      "tryAgain": "Try Again",
+      "alternativeMethod": "Or use alternative method:",
+      "payWithPayPal": "Pay with PayPal",
+      "returnAfterPayment": "After payment, please return to this page to complete your order."
+    },
+    "bankTransfer": {
+      "title": "Bank Transfer",
+      "instructions": "Please use the following information to make a bank transfer:",
+      "scanQRCode": "Scan QR code to pay:",
+      "qrInstructions": "Use your banking app to scan the QR code",
+      "bankDetails": "Bank transfer details:",
+      "bankName": "Bank",
+      "accountName": "Account name",
+      "accountNumber": "Account number",
+      "amount": "Amount",
+      "reference": "Transfer reference",
+      "noteReference": "⚠️ Please enter the exact transfer reference for quick order processing",
+      "afterPayment": "After bank transfer:",
+      "step1": "Keep your transfer receipt",
+      "step2": "Order will be processed within 1-2 hours",
+      "step3": "You will receive email confirmation when order is approved",
+      "routingNumber": "Routing Number",
+      "referenceNote": "Your order number will be provided after checkout",
+      "exampleBank": "Example Bank",
+      "exampleStoreName": "Your Store Name"
+    },
+    "orderSummary": {
+      "title": "Order Summary",
+      "subtotal": "Subtotal",
+      "shipping": "Shipping",
+      "tax": "Tax (7%)",
+      "total": "Total",
+      "freeShipping": "Free"
+    },
+    "placeOrder": "Place Order",
+    "placeOrderWithTotal": "Place Order - {{total}}",
+    "createOrder": "Create Order",
+    "securityNotice": {
+      "title": "Secure checkout",
+      "message": "Your payment information is processed securely. We do not store credit card details."
+    },
+    "validation": {
+      "required": "This field is required",
+      "emailInvalid": "Please enter a valid email address",
+      "phoneInvalid": "Please enter a valid 10-digit phone number",
+      "zipCodeInvalid": "Please enter a valid zip code",
+      "cardNumberRequired": "Card number is required",
+      "cardNumberInvalid": "Please enter a valid 16-digit card number",
+      "cardNameRequired": "Name on card is required",
+      "cardExpiryRequired": "Expiry date is required",
+      "cardExpiryInvalid": "Please use MM/YY format",
+      "cardCvcRequired": "CVC is required",
+      "cardCvcInvalid": "Please enter a valid CVC"
+    },
+    "success": {
+      "message": "Your order has been placed successfully!"
+    },
+    "orderNotes": {
+      "title": "Order Notes (Optional)",
+      "placeholder": "Add any special instructions for your order..."
+    },
+    "continueToPayment": "Continue to Payment",
+    "createSepayOrder": "Create Order and Get QR Code",
+    "cod": {
+      "title": "Cash on Delivery (COD)",
+      "placeOrder": "Place Order (Cash on Delivery)",
+      "orderCreatedSuccess": "Order placed successfully! You will pay when you receive the goods.",
+      "info1": "You will pay directly to the delivery person",
+      "info2": "Only cash payment is accepted",
+      "info3": "Please prepare the exact amount for convenient delivery",
+      "info4": "You can inspect the goods before payment"
+    }
+  },
+  "orders": {
+    "title": "My Orders",
+    "loginRequired": "Login Required",
+    "loginMessage": "Please log in to view your orders.",
+    "empty": {
+      "title": "No Orders Yet",
+      "message": "You haven't placed any orders yet. Start shopping to see your orders here.",
+      "startShopping": "Start Shopping"
+    },
+    "error": {
+      "title": "Error Loading Orders",
+      "message": "Something went wrong while loading your orders"
+    },
+    "orderNumber": "Order #{{number}}",
+    "placedOn": "Placed on {{date}}",
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "paymentStatus": {
+      "pending": "Pending",
+      "paid": "Paid",
+      "failed": "Failed",
+      "refunded": "Refunded"
+    },
+    "viewDetails": "View Details",
+    "hideDetails": "Hide Details",
+    "writeReview": "Write a Review",
+    "items": "{{count}} item",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "tracking": "Tracking",
+    "track": "Track",
+    "estimatedDelivery": "Est. Delivery",
+    "orderItems": "Order Items",
+    "orderSummary": "Order Summary",
+    "quantity": "Qty",
+    "price": "Price",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "tax": "Tax",
+    "discount": "Discount",
+    "total": "Total",
+    "shippingAddress": "Shipping Address",
+    "phone": "Phone",
+    "returnItems": "Return Items",
+    "downloadInvoice": "Download Invoice",
+    "cancelOrder": "Cancel",
+    "cancelling": "Cancelling...",
+    "cancelConfirm": "Are you sure you want to cancel this order?",
+    "repayOrder": "Pay Again",
+    "repaying": "Processing...",
+    "repayConfirm": "Do you want to pay for this order again?",
+    "noItemsFound": "No items found",
+    "unknownProduct": "Unknown Product",
+    "ordersTotal": "orders total",
+    "previous": "Previous",
+    "next": "Next",
+    "tryAgain": "Try Again",
+    "details": {
+      "orderItems": "Order Items",
+      "shippingAddress": "Shipping Address",
+      "orderSummary": "Order Summary",
+      "subtotal": "Subtotal", 
+      "shipping": "Shipping",
+      "tax": "Tax",
+      "discount": "Discount",
+      "total": "Total",
+      "quantity": "Qty",
+      "price": "Price",
+      "noItemsFound": "No items found",
+      "tracking": "Tracking",
+      "estimatedDelivery": "Est. Delivery",
+      "phone": "Phone",
+      "orderNotes": "Order Notes"
+    }
+  },
+  "payment": {
+    "initializingPayment": "Initializing payment...",
+    "paymentDetails": "Payment Details",
+    "billingAddress": "Billing Address",
+    "processing": "Processing...",
+    "payNow": "Pay {{amount}}",
+    "securePayment": "Secure Payment",
+    "securityNotice": "Your payment information is encrypted and secure.",
+    "errors": {
+      "initializationFailed": "Failed to initialize payment. Please try again.",
+      "paymentFailed": "Payment failed. Please try again.",
+      "confirmationFailed": "Payment confirmation failed. Please contact support."
+    }
+  },
+  "admin": {
+    "dashboard": {
+      "title": "Admin Dashboard",
+      "lastUpdated": "Last updated",
+      "stats": {
+        "totalRevenue": "Total Revenue",
+        "totalOrders": "Total Orders",
+        "totalUsers": "Total Users",
+        "totalProducts": "Total Products",
+        "activeProducts": "Active products",
+        "fromLastMonth": "from last month"
+      },
+      "alerts": {
+        "pendingOrders": "You have {{count}} pending orders that need attention",
+        "viewOrders": "View Orders"
+      },
+      "sections": {
+        "recentOrders": "Recent Orders",
+        "topProducts": "Top Products",
+        "viewAll": "View All"
+      },
+      "table": {
+        "order": "Order",
+        "customer": "Customer",
+        "date": "Date",
+        "total": "Total",
+        "status": "Status",
+        "sold": "sold",
+        "noRecentOrders": "No recent orders",
+        "noProductData": "No product data available"
+      },
+      "orderStatus": {
+        "pending": "Pending",
+        "processing": "Processing",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "cancelled": "Cancelled"
+      },
+      "errors": {
+        "loadingDashboard": "Error Loading Dashboard",
+        "failedToLoad": "Failed to load dashboard data. Please try again."
+      }
+    },
+    "orders": {
+      "title": "Orders Management",
+      "subtitle": "Track and update all customer orders",
+      "searchPlaceholder": "Search orders by number, customer name, or email...",
+      "filterByStatus": "Filter by Status",
+      "allStatus": "All Status",
+      "noOrdersFound": "No orders found",
+      "actions": {
+        "view": "View",
+        "edit": "Edit",
+        "update": "Update",
+        "delete": "Delete"
+      },
+      "table": {
+        "orderNumber": "Order",
+        "customer": "Customer",
+        "date": "Date",
+        "items": "Items",
+        "total": "Total",
+        "status": "Status",
+        "payment": "Payment",
+        "actions": "Actions"
+      },
+      "status": {
+        "pending": "Pending",
+        "processing": "Processing",
+        "shipped": "Shipped",
+        "delivered": "Delivered",
+        "cancelled": "Cancelled"
+      },
+      "paymentStatus": {
+        "pending": "Pending",
+        "paid": "Paid",
+        "failed": "Failed",
+        "refunded": "Refunded"
+      },
+      "itemsCount": "{{count}} item",
+      "itemsCount_one": "{{count}} item",
+      "itemsCount_other": "{{count}} items",
+      "pagination": {
+        "showing": "Showing",
+        "to": "to",
+        "of": "of",
+        "results": "results",
+        "previous": "Previous",
+        "next": "Next"
+      },
+      "details": {
+        "title": "Order Details",
+        "orderNumber": "Order Number",
+        "orderDate": "Order Date",
+        "orderStatus": "Order Status",
+        "paymentStatus": "Payment Status",
+        "customer": {
+          "title": "Customer Information",
+          "name": "Name",
+          "email": "Email",
+          "phone": "Phone"
+        },
+        "shipping": {
+          "title": "Shipping Address",
+          "fullName": "Full Name",
+          "address": "Address",
+          "phone": "Phone"
+        },
+        "items": {
+          "title": "Order Items",
+          "quantity": "Quantity",
+          "price": "Price"
+        },
+        "summary": {
+          "title": "Order Summary",
+          "subtotal": "Subtotal",
+          "tax": "Tax",
+          "shipping": "Shipping",
+          "discount": "Discount",
+          "total": "Total"
+        },
+        "orderNotes": "Order Notes"
+      },
+      "updateStatus": {
+        "title": "Update Order Status",
+        "currentStatus": "Current status",
+        "newStatus": "New Status",
+        "selectNewStatus": "Select new status",
+        "note": "Note (Optional)",
+        "notePlaceholder": "Add a note about this status change...",
+        "cancel": "Cancel",
+        "update": "Update",
+        "updating": "Updating..."
+      },
+      "messages": {
+        "updateSuccess": "Order status updated successfully",
+        "updateError": "Error updating order status",
+        "loadError": "Error loading orders. Please try again.",
+        "retry": "Retry"
+      }
+    }
+  },
+  "product": {
+    "viewDetails": "View Details",
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "price": "Price",
+    "originalPrice": "Original Price",
+    "discount": "Discount",
+    "rating": "Rating",
+    "reviews": "Reviews",
+    "description": "Description",
+    "specifications": "Specifications",
+    "addedToCart": "Added to cart",
+    "quantity": "Quantity",
+    "selectVariant": "Select Variant",
+    "relatedProducts": "Related Products",
+    "details": {
+      "information": "Product Information",
+      "specifications": "Specifications",
+      "reviews": "Reviews",
+      "description": "Product Description",
+      "features": "Key Features",
+      "inStock": "In Stock",
+      "outOfStock": "Out of Stock",
+      "stockQuantity": "Quantity: {{quantity}} items",
+      "averageRating": "Average Rating",
+      "totalReviews": "{{count}} reviews",
+      "noReviews": "No reviews yet",
+      "writeReview": "Write Review",
+      "showMore": "Show More",
+      "showLess": "Show Less"
+    },
+    "specifications": {
+      "title": "Specifications",
+      "category": "Category",
+      "general": "General Information",
+      "performance": "Performance",
+      "display": "Display",
+      "connectivity": "Connectivity",
+      "dimensions": "Dimensions",
+      "noSpecs": "No specifications available",
+      "updateSoon": "Information will be updated soon"
+    },
+    "reviews": {
+      "title": "Product Reviews",
+      "writeReview": "Write Review",
+      "editReview": "Edit Review",
+      "deleteReview": "Delete Review",
+      "yourReview": "Your Review",
+      "rating": "Rating",
+      "reviewTitle": "Review Title",
+      "reviewContent": "Review Content",
+      "submitReview": "Submit Review",
+      "updateReview": "Update Review",
+      "cancelReview": "Cancel",
+      "helpful": "Helpful",
+      "notHelpful": "Not Helpful",
+      "wasHelpful": "Was this review helpful?",
+      "helpfulCount": "{{count}} people found this helpful",
+      "verifiedPurchase": "Verified Purchase",
+      "sortBy": "Sort by",
+      "sortNewest": "Newest",
+      "sortOldest": "Oldest",
+      "sortHighestRating": "Highest Rating",
+      "sortLowestRating": "Lowest Rating",
+      "sortMostHelpful": "Most Helpful",
+      "filterBy": "Filter by",
+      "allRatings": "All Ratings",
+      "fiveStars": "5 stars",
+      "fourStars": "4 stars",
+      "threeStars": "3 stars",
+      "twoStars": "2 stars",
+      "oneStar": "1 star",
+      "withPhotos": "With Photos",
+      "verifiedOnly": "Verified Purchase",
+      "messages": {
+        "loginRequired": "Please login to write a review",
+        "purchaseRequired": "You must purchase this product to review it",
+        "alreadyReviewed": "You have already reviewed this product",
+        "reviewSubmitted": "Your review has been submitted successfully",
+        "reviewUpdated": "Review has been updated",
+        "reviewDeleted": "Review has been deleted",
+        "confirmDelete": "Are you sure you want to delete this review?",
+        "ratingRequired": "Please select a star rating",
+        "titleRequired": "Please enter a review title",
+        "contentRequired": "Please enter review content",
+        "titleLength": "Title must be 5-100 characters",
+        "contentLength": "Content must be 10-1000 characters"
+      }
+    },
+    "recommendations": {
+      "relatedProducts": {
+        "title": "Related Products"
+      },
+      "youMightLike": {
+        "title": "You might like"
+      },
+      "badges": {
+        "related": "Related",
+        "youmightlike": "Best Seller",
+        "brand": "Same Brand",
+        "specs": "Similar Specs"
+      },
+      "indicators": {
+        "specsMatch": "Match",
+        "priceDiff": "Difference",
+        "samePrice": "Similar price range",
+        "bestseller": "Best seller in {{category}} - Sold {{count}} times",
+        "featured": "Featured product in {{category}} with similar price range"
+      },
+      "noResults": "No product recommendations"
+    }
+  },
+  "warranty": {
+    "title": "Warranty Packages",
+    "selectPackage": "Choose warranty package",
+    "basicWarranty": "Basic Warranty",
+    "extendedWarranty": "Extended Warranty",
+    "comprehensiveWarranty": "Comprehensive Warranty", 
+    "duration": "Duration: {{months}} months",
+    "coverage": "Coverage",
+    "terms": "Terms",
+    "free": "Free",
+    "totalCost": "Total warranty cost:",
+    "viewDetails": "View details",
+    "collapse": "Collapse",
+    "included": "Included",
+    "optional": "Optional",
+    "recommended": "Recommended",
+    "popular": "Popular",
+    "details": {
+      "whatsCovered": "What's covered",
+      "whatsNotCovered": "What's not covered",
+      "howToClaim": "How to claim",
+      "additionalBenefits": "Additional benefits"
+    },
+    "infoNote": "Basic warranty is included free with all products. Additional warranty packages are optional upgrades to enhance your product protection.",
+    "admin": {
+      "title": "Manage Warranty Packages",
+      "create": "Create New Warranty Package",
+      "edit": "Edit Warranty Package", 
+      "delete": "Delete Warranty Package",
+      "name": "Package Name",
+      "description": "Description",
+      "price": "Price",
+      "duration": "Duration (months)",
+      "coverage": "Coverage",
+      "terms": "Terms",
+      "isActive": "Active Status",
+      "sortOrder": "Sort Order",
+      "actions": "Actions",
+      "confirmDelete": "Are you sure you want to delete this warranty package?",
+      "created": "Warranty package created successfully",
+      "updated": "Warranty package updated successfully",
+      "deleted": "Warranty package deleted successfully", 
+      "error": "An error occurred while processing warranty package"
+    }
+  },
+  "footer": {
+    "company": {
+      "name": "BadmintonShop",
+      "description": "Your one-stop destination for quality products at affordable prices. We're committed to providing an exceptional shopping experience.",
+      "socialMedia": {
+        "facebook": "Facebook",
+        "twitter": "Twitter",
+        "instagram": "Instagram", 
+        "youtube": "YouTube"
+      }
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "home": "Home",
+      "shop": "Shop", 
+      "categories": "Categories",
+      "deals": "Deals",
+      "newArrivals": "New Arrivals",
+      "bestSellers": "Best Sellers"
+    },
+    "customerService": {
+      "title": "Customer Service",
+      "contactUs": "Contact Us",
+      "faqs": "FAQs",
+      "shippingReturns": "Shipping & Returns",
+      "orderTracking": "Order Tracking",
+      "privacyPolicy": "Privacy Policy",
+      "termsConditions": "Terms & Conditions"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "address": "421c Tran Chien Street, Can Tho City",
+      "email": "akaisui03@gmail.com",
+      "phone": "+84 365907475",
+      "hours": {
+        "weekdays": "Mon-Fri: 9AM - 6PM",
+        "weekends": "Sat-Sun: 10AM - 4PM"
+      }
+    },
+    "payment": {
+      "visa": "Visa",
+      "mastercard": "Mastercard",
+      "paypal": "PayPal", 
+      "applePay": "Apple Pay",
+      "momo": "MoMo",
+      "zaloPay": "ZaloPay"
+    },
+    "copyright": "© {{year}} BadmintonShop - Trusted badminton store in Can Tho City."
+  },
+  "shop": {
+    "pageTitle": "Product Store",
+    "pageDescription": "Explore our product collection",
+    "productsCount": "Showing {{showing}} of {{total}} products",
+    "filters": {
+      "title": "Product Filters",
+      "close": "Close filters",
+      "clear": "Clear filters",
+      "apply": "Apply",
+      "categories": "Categories",
+      "priceRange": "Price Range",
+      "minPrice": "Min Price",
+      "maxPrice": "Max Price"
+    },
+    "sort": {
+      "label": "Sort by",
+      "placeholder": "Sort",
+      "newest": "Newest",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "popular": "Popularity"
+    },
+    "viewMode": {
+      "label": "View mode:",
+      "grid": "Grid",
+      "list": "List"
+    },
+    "noProducts": {
+      "title": "No products found",
+      "description": "Try adjusting your filters or search term",
+      "clearFilters": "Clear Filters"
+    }
+  },
+  "profile": {
+    "pageTitle": "My Profile",
+    "personalInfo": {
+      "title": "Personal Information",
+      "editButton": "Edit Profile"
+    },
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "changePassword": "Change Password",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "passwordPlaceholder": "••••••••"
+    },
+    "validation": {
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "currentPasswordRequired": "Current password is required to change password",
+      "newPasswordRequired": "New password is required",
+      "passwordMinLength": "Password must be at least 6 characters",
+      "confirmPasswordRequired": "Please confirm your new password",
+      "passwordsNotMatch": "Passwords do not match"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "saveChanges": "Save Changes",
+      "saving": "Saving..."
+    },
+    "messages": {
+      "profileUpdated": "Profile updated successfully",
+      "passwordChanged": "Password changed successfully",
+      "updateFailed": "Failed to update profile"
+    },
+    "address": {
+      "title": "Shipping Addresses",
+      "subtitle": "Manage your shipping addresses",
+      "addNew": "Add New Address",
+      "addFirst": "Add Your First Address",
+      "edit": "Edit",
+      "delete": "Delete",
+      "deleting": "Deleting...",
+      "setDefault": "Set as Default",
+      "updating": "Updating...",
+      "retry": "Try Again",
+      "changeAddress": "Change Address",
+      "selectAddress": "Select Address",
+      "default": "Default",
+      "form": {
+        "createTitle": "Add New Address",
+        "editTitle": "Edit Address",
+        "receiverName": "Receiver Name *",
+        "receiverNamePlaceholder": "Enter receiver name",
+        "phone": "Phone Number *",
+        "phonePlaceholder": "Enter phone number",
+        "address": "Address *",
+        "province": "Province/City *",
+        "provincePlaceholder": "Select province/city",
+        "ward": "Ward/Commune *",
+        "wardPlaceholder": "Select ward/commune",
+        "selectProvinceFirst": "Select province first",
+        "detailAddress": "Detailed Address *",
+        "detailAddressPlaceholder": "House number, street name (e.g., No. 10, ABC Street)",
+        "notes": "Notes",
+        "notesPlaceholder": "Additional notes for delivery (optional)",
+        "addressLabel": "Address Type",
+        "setAsDefault": "Set as default address",
+        "cancel": "Cancel",
+        "save": "Save",
+        "create": "Add Address",
+        "update": "Update Address",
+        "saving": "Saving..."
+      },
+      "labels": {
+        "home": "🏠 Home",
+        "office": "🏢 Office",
+        "other": "📍 Other",
+        "default": "Default"
+      },
+      "validation": {
+        "receiverNameRequired": "Receiver name is required",
+        "receiverNameMin": "Receiver name must be at least 2 characters",
+        "receiverNameMax": "Receiver name cannot exceed 50 characters",
+        "receiverNameInvalid": "Receiver name can only contain letters and spaces",
+        "phoneRequired": "Phone number is required",
+        "phoneMin": "Phone number must have at least 10 digits",
+        "phoneMax": "Phone number cannot exceed 11 digits",
+        "phoneInvalid": "Invalid Vietnamese phone number format",
+        "provinceRequired": "Please select a province/city",
+        "wardRequired": "Please select a ward/commune",
+        "detailAddressRequired": "Detailed address is required",
+        "detailAddressMin": "Detailed address must be at least 5 characters",
+        "detailAddressMax": "Detailed address cannot exceed 200 characters"
+      },
+      "messages": {
+        "addSuccess": "New address added successfully",
+        "updateSuccess": "Address updated successfully",
+        "deleteSuccess": "Address deleted successfully",
+        "setDefaultSuccess": "Default address set successfully",
+        "addError": "An error occurred. Please try again.",
+        "updateError": "Unable to update address. Please try again.",
+        "deleteError": "Unable to delete address. Please try again.",
+        "setDefaultError": "Unable to set as default. Please try again.",
+        "loadError": "Unable to load address list. Please try again.",
+        "noAddresses": "No addresses yet",
+        "noAddressSelected": "No shipping address selected",
+        "deleteConfirm": "Are you sure you want to delete this address?",
+        "confirmDelete": "Are you sure you want to delete this address?",
+        "error": "An error occurred. Please try again.",
+        "loading": "Loading location data..."
+      },
+      "empty": {
+        "title": "No addresses yet",
+        "description": "Add an address for convenient delivery"
+      },
+      "actions": {
+        "addNew": "Add New Address",
+        "change": "Change Address",
+        "select": "Select Address",
+        "selectAddress": "Select Shipping Address",
+        "edit": "Edit",
+        "delete": "Delete",
+        "deleting": "Deleting...",
+        "setDefault": "Set as Default",
+        "updating": "Updating...",
+        "retry": "Try Again"
+      }
+    }
+  },
+  "categories": {
+    "pageTitle": "Browse All Categories",
+    "searchPlaceholder": "Search categories...",
+    "loading": {
+      "error": "Error Loading Categories",
+      "message": "We encountered an error while loading the categories. Please try again later."
+    },
+    "empty": {
+      "title": "No categories found",
+      "message": "Try a different search term"
+    },
+    "productCount": "products"
+  },
+  "deals": {
+    "hero": {
+      "title": "Super Discount - Over 50% OFF",
+      "description": "Discover shocking discounted products with over 50% off. Limited time offer, buy now or miss out!",
+      "badge": "OVER 50% OFF"
+    },
+    "pageDescription": {
+      "withProducts": "Showing {{count}} products with over 50% discount",
+      "default": "Discover shocking discounted products"
+    },
+    "sort": {
+      "placeholder": "Sort by",
+      "options": {
+        "discountDesc": "Highest discount",
+        "priceAsc": "Price: Low to High",
+        "priceDesc": "Price: High to Low", 
+        "newest": "Newest"
+      }
+    },
+    "error": {
+      "title": "Error loading discounted products",
+      "message": "An error occurred while loading the discounted product list. Please try again later."
+    },
+    "empty": {
+      "title": "No products with over 50% discount",
+      "message": "Please come back later to see new offers"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About BadmintonShop",
+      "subtitle": "We're on a mission to provide high-quality badminton products at affordable prices with exceptional customer service."
+    },
+    "story": {
+      "title": "Our Story",
+      "paragraph1": "Founded in 2023, BadmintonShop started with a simple idea: make badminton shopping easier, more enjoyable, and accessible to everyone. What began as a small online store has grown into a platform offering thousands of professional badminton products.",
+      "paragraph2": "Our team is passionate about curating the best badminton products and creating a seamless shopping experience. We carefully select each item in our inventory to ensure it meets our standards for quality, value, and sustainability.",
+      "paragraph3": "As we continue to grow, our commitment to customer satisfaction remains at the heart of everything we do. We're constantly improving our platform, expanding our badminton product range, and finding new ways to delight our customers.",
+      "imageAlt": "Our team working"
+    },
+    "values": {
+      "title": "Our Values",
+      "quality": {
+        "title": "Quality",
+        "description": "We never compromise on quality. Every badminton product we offer is carefully selected and tested to ensure it meets our high standards."
+      },
+      "customerFirst": {
+        "title": "Customer First",
+        "description": "Our customers are at the center of everything we do. We strive to provide exceptional service and support at every step of your badminton shopping journey."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "We're constantly looking for new ways to improve our platform and offer innovative badminton products that make your life better and more convenient."
+      }
+    },
+    "team": {
+      "title": "Our Team",
+      "roles": {
+        "founderCeo": "Founder & CEO",
+        "cto": "CTO",
+        "headOfProduct": "Head of Product",
+        "customerExperience": "Customer Experience"
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Shopping?",
+      "description": "Explore our wide range of badminton products and discover why thousands of customers choose BadmintonShop for their badminton shopping needs.",
+      "browseProducts": "Browse Products",
+      "contactUs": "Contact Us"
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact Us",
+      "subtitle": "Have questions or feedback? We'd love to hear from you. Our team is here to help."
+    },
+    "form": {
+      "title": "Send a Message",
+      "labels": {
+        "name": "Your Name",
+        "email": "Email Address",
+        "subject": "Subject",
+        "message": "Message"
+      },
+      "subjects": {
+        "placeholder": "Select a subject",
+        "general": "General Inquiry",
+        "support": "Customer Support",
+        "feedback": "Feedback",
+        "partnership": "Business Partnership"
+      },
+      "buttons": {
+        "send": "Send Message",
+        "sending": "Sending..."
+      },
+      "messages": {
+        "success": "Thank you for your message! We'll get back to you as soon as possible.",
+        "error": "An error occurred while sending your message. Please try again."
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "phone": {
+        "title": "Phone",
+        "number": "+1 (555) 123-4567",
+        "hours": "Monday - Friday, 9:00 AM - 6:00 PM EST"
+      },
+      "email": {
+        "title": "Email",
+        "address": "support@badmintonshop.com",
+        "response": "We'll respond within 24-48 hours"
+      },
+      "address": {
+        "title": "Address",
+        "street": "123 Commerce Street",
+        "suite": "Suite 500",
+        "city": "New York, NY 10001"
+      }
+    },
+    "social": {
+      "title": "Connect With Us"
+    },
+    "map": {
+      "title": "Our Location",
+      "placeholder": "Map placeholder - Replace with Google Maps or other map service"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": {
+        "hours": {
+          "question": "What are your business hours?",
+          "answer": "Our customer service team is available Monday through Friday from 9:00 AM to 6:00 PM Eastern Time. Our online store is open 24/7 for your shopping convenience."
+        },
+        "tracking": {
+          "question": "How can I track my order?",
+          "answer": "Once your order ships, you will receive a tracking number via email. You can use this number to track your package on our website or directly through the carrier's website."
+        },
+        "returns": {
+          "question": "What is your return policy?",
+          "answer": "We offer a 30-day return policy for most items. Products must be returned in their original condition and packaging. Please visit our Returns page for more details."
+        },
+        "shipping": {
+          "question": "Do you ship internationally?",
+          "answer": "Yes, we ship to most countries worldwide. International shipping rates and delivery times vary by location. You can see the shipping options available to your country during checkout."
+        }
+      }
+    }
+  },
+  "shippingReturns": {
+    "title": "Shipping & Returns",
+    "description": "Information about our shipping policies, delivery times, and return procedures.",
+    "features": {
+      "freeShipping": {
+        "title": "Free Shipping",
+        "description": "On all orders over $50 within the continental US"
+      },
+      "fastDelivery": {
+        "title": "Fast Delivery",
+        "description": "Most orders delivered within 3-5 business days"
+      },
+      "easyReturns": {
+        "title": "Easy Returns",
+        "description": "30-day hassle-free return policy"
+      }
+    },
+    "shipping": {
+      "title": "Shipping Information",
+      "methods": {
+        "title": "Shipping Methods & Delivery Times",
+        "table": {
+          "method": "Shipping Method",
+          "deliveryTime": "Estimated Delivery Time",
+          "cost": "Cost",
+          "standard": "Standard Shipping",
+          "express": "Express Shipping",
+          "international": "International Shipping",
+          "standardTime": "3-5 business days",
+          "expressTime": "1-2 business days",
+          "internationalTime": "7-14 business days",
+          "standardCost": "$4.99 (Free on orders over $50)",
+          "expressCost": "$9.99",
+          "internationalCost": "Varies by location"
+        }
+      },
+      "processing": {
+        "title": "Order Processing",
+        "description1": "Orders are typically processed within 1-2 business days after payment confirmation. During peak seasons or promotional periods, processing may take an additional 1-2 business days.",
+        "description2": "Once your order ships, you will receive a shipping confirmation email with tracking information. You can also track your order by logging into your account and viewing your order history."
+      },
+      "international": {
+        "title": "International Shipping",
+        "description1": "We ship to most countries worldwide. International customers may be subject to import duties, taxes, and customs clearance fees, which are the responsibility of the recipient. These charges vary by country and are not included in the shipping cost or product price.",
+        "description2": "International delivery times may vary depending on customs processing in your country. Please allow additional time for international shipments to arrive."
+      }
+    },
+    "returns": {
+      "title": "Returns & Refunds",
+      "policy": {
+        "title": "Return Policy",
+        "description1": "We offer a 30-day return policy for most items. To be eligible for a return, your item must be unused, in the same condition that you received it, and in its original packaging. Certain products, such as personalized items or downloadable software, are not eligible for return.",
+        "description2": "To initiate a return, please log into your account, go to your order history, and select the order containing the item you wish to return. Follow the instructions to generate a return shipping label and return authorization."
+      },
+      "process": {
+        "title": "Refund Process",
+        "description1": "Once we receive and inspect your return, we'll send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund.",
+        "description2": "If approved, your refund will be processed, and a credit will automatically be applied to your original method of payment within 3-5 business days. Please note that it may take an additional 2-7 business days for the refund to appear on your statement, depending on your financial institution.",
+        "description3": "Shipping costs are non-refundable. If you receive a refund, the cost of return shipping will be deducted from your refund unless the return is due to our error (you received an incorrect or defective item)."
+      },
+      "exchanges": {
+        "title": "Exchanges",
+        "description": "If you need to exchange an item for the same product in a different size or color, please initiate a return and place a new order for the desired item. This ensures the fastest processing time and availability of your preferred item."
+      },
+      "damaged": {
+        "title": "Damaged or Defective Items",
+        "description": "If you receive a damaged or defective item, please contact our customer service team within 48 hours of receiving your order. We will provide instructions for returning the item and send a replacement or issue a full refund, including shipping costs."
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "questions": {
+        "changeAddress": {
+          "question": "Can I change my shipping address after placing an order?",
+          "answer": "If you need to change your shipping address, please contact our customer service team as soon as possible. We can usually accommodate address changes if the order has not yet been processed for shipping."
+        },
+        "poBox": {
+          "question": "Do you ship to PO boxes?",
+          "answer": "Yes, we ship to PO boxes for standard shipping. However, express shipping and some larger items may require a physical address for delivery."
+        },
+        "trackOrder": {
+          "question": "How can I track my order?",
+          "answer": "Once your order ships, you will receive a shipping confirmation email with tracking information. You can also track your order by logging into your account and viewing your order history."
+        },
+        "lostPackage": {
+          "question": "What should I do if my package is lost or stolen?",
+          "answer": "If your tracking information shows that your package was delivered but you haven't received it, please check with neighbors or your local post office first. If you believe your package is lost or stolen, contact our customer service team within 7 days of the delivery date, and we'll help resolve the issue."
+        },
+        "giftReturn": {
+          "question": "Can I return a gift?",
+          "answer": "Yes, gifts can be returned following our standard return policy. You'll need the order number or gift receipt. The refund will be issued as a store credit to the gift recipient."
+        }
+      }
+    },
+    "contact": {
+      "title": "Need More Help?",
+      "description": "If you have any questions about shipping, returns, or refunds, our customer service team is here to help.",
+      "contactUs": "Contact Us",
+      "viewAllFaqs": "View All FAQs"
+    }
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: June 1, 2023",
+    "introduction": "At BadmintonShop, we take your privacy seriously. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or make a purchase. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not access the site.",
+    "informationWeCollect": {
+      "title": "Information We Collect",
+      "description": "We collect information about you in various ways when you use our website. This information may include:",
+      "personalInfo": {
+        "title": "Personal Information:",
+        "description": "Name, email address, postal address, phone number, and other information you provide when creating an account, making a purchase, or contacting customer service."
+      },
+      "transactionInfo": {
+        "title": "Transaction Information:",
+        "description": "Details about purchases you make, including payment information, product details, and shipping information."
+      },
+      "logData": {
+        "title": "Log Data:",
+        "description": "Information that your browser automatically sends whenever you visit our website, including your IP address, browser type, operating system, and referring URLs."
+      },
+      "cookies": {
+        "title": "Cookies and Similar Technologies:",
+        "description": "We use cookies and similar tracking technologies to track activity on our website and hold certain information to enhance your experience."
+      }
+    },
+    "howWeUse": {
+      "title": "How We Use Your Information",
+      "description": "We may use the information we collect for various purposes, including to:",
+      "items": [
+        "Process and fulfill your orders",
+        "Provide customer service and respond to inquiries",
+        "Send transactional emails and order confirmations",
+        "Send marketing communications (with your consent)",
+        "Improve our website and product offerings",
+        "Personalize your shopping experience",
+        "Prevent fraud and enhance security",
+        "Comply with legal obligations"
+      ]
+    },
+    "sharingInfo": {
+      "title": "Sharing Your Information",
+      "description": "We may share your information with third parties in the following situations:",
+      "serviceProviders": {
+        "title": "Service Providers:",
+        "description": "We may share your information with third-party service providers who perform services on our behalf, such as payment processing, shipping, data analysis, email delivery, and customer service."
+      },
+      "businessTransfers": {
+        "title": "Business Transfers:",
+        "description": "If we are involved in a merger, acquisition, or sale of all or a portion of our assets, your information may be transferred as part of that transaction."
+      },
+      "legalRequirements": {
+        "title": "Legal Requirements:",
+        "description": "We may disclose your information if required to do so by law or in response to valid requests by public authorities."
+      },
+      "withConsent": {
+        "title": "With Your Consent:",
+        "description": "We may share your information with third parties when you have given us your consent to do so."
+      }
+    },
+    "dataSecurity": {
+      "title": "Data Security",
+      "description": "We implement appropriate technical and organizational measures to maintain the safety of your personal information. However, no Internet transmission is ever completely secure or error-free. In particular, emails sent to or from our website may not be secure, and you should take special care in deciding what information you send to us via email."
+    },
+    "yourRights": {
+      "title": "Your Rights",
+      "description": "Depending on your location, you may have certain rights regarding your personal information, including:",
+      "items": [
+        "The right to access personal information we hold about you",
+        "The right to request correction of inaccurate information",
+        "The right to request deletion of your information",
+        "The right to object to processing of your information",
+        "The right to data portability",
+        "The right to withdraw consent"
+      ],
+      "exerciseRights": "To exercise these rights, please contact us using the information provided in the \"Contact Us\" section below."
+    },
+    "cookies": {
+      "title": "Cookies",
+      "description": "We use cookies and similar tracking technologies to track activity on our website and hold certain information. Cookies are files with a small amount of data which may include an anonymous unique identifier. You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, if you do not accept cookies, you may not be able to use some portions of our website."
+    },
+    "childrenPrivacy": {
+      "title": "Children's Privacy",
+      "description": "Our website is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we can take necessary actions."
+    },
+    "changes": {
+      "title": "Changes to This Privacy Policy",
+      "description": "We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the \"Last Updated\" date. You are advised to review this Privacy Policy periodically for any changes."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "If you have any questions about this Privacy Policy, please contact us at:",
+      "email": "Email: akaisui03@gmail.com",
+      "phone": "Phone: +84 365907475",
+      "address": "Address: 421c Tran Chien Street, Can Tho City"
+    },
+    "footer": {
+      "description": "If you have any questions or concerns about our privacy practices, please don't hesitate to contact us.",
+      "contactButton": "Contact Us"
+    }
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "lastUpdated": "Last updated: June 1, 2023",
+    "introduction": "Welcome to BadmintonShop. These terms and conditions outline the rules and regulations for the use of our website. By accessing this website, we assume you accept these terms and conditions in full. Do not continue to use BadmintonShop if you do not accept all of the terms and conditions stated on this page.",
+    "definitions": {
+      "title": "1. Definitions",
+      "description": "The following terminology applies to these Terms and Conditions, Privacy Statement and Disclaimer Notice and any or all Agreements: \"Client\", \"You\" and \"Your\" refers to you, the person accessing this website and accepting the Company's terms and conditions. \"The Company\", \"Ourselves\", \"We\", \"Our\" and \"Us\", refers to BadmintonShop. \"Party\", \"Parties\", or \"Us\", refers to both the Client and ourselves, or either the Client or ourselves."
+    },
+    "license": {
+      "title": "2. License",
+      "description1": "Unless otherwise stated, BadmintonShop and/or its licensors own the intellectual property rights for all material on BadmintonShop. All intellectual property rights are reserved. You may view and/or print pages from the website for your own personal use subject to restrictions set in these terms and conditions.",
+      "description2": "You must not:",
+      "restrictions": [
+        "Republish material from this website",
+        "Sell, rent or sub-license material from this website",
+        "Reproduce, duplicate or copy material from this website",
+        "Redistribute content from BadmintonShop (unless content is specifically made for redistribution)"
+      ]
+    },
+    "userAccount": {
+      "title": "3. User Account",
+      "description": "If you create an account on our website, you are responsible for maintaining the security of your account, and you are fully responsible for all activities that occur under the account and any other actions taken in connection with the account. You must immediately notify us of any unauthorized uses of your account or any other breaches of security."
+    },
+    "productsServices": {
+      "title": "4. Products and Services",
+      "description1": "All products and services displayed on our website are subject to availability. We reserve the right to discontinue any product or service at any time. Prices for our products are subject to change without notice. We reserve the right at any time to modify or discontinue any product or service without notice.",
+      "description2": "We shall not be liable to you or to any third-party for any modification, price change, suspension or discontinuance of any product or service."
+    },
+    "accuracyInfo": {
+      "title": "5. Accuracy of Information",
+      "description": "We strive to provide accurate product descriptions, pricing, and availability information. However, we do not warrant that product descriptions, pricing, or other content on this site is accurate, complete, reliable, current, or error-free. If a product offered by BadmintonShop is not as described, your sole remedy is to return it in unused condition."
+    },
+    "orderingPayment": {
+      "title": "6. Ordering and Payment",
+      "description1": "When you place an order, you are offering to purchase a product at the listed price. We reserve the right to accept or decline your order for any reason, including product unavailability, errors in pricing or product information, or problems with your payment method.",
+      "description2": "By placing an order, you warrant that you are at least 18 years old and that the information you provide to us during the order process is accurate and complete. You are responsible for all charges incurred under your account."
+    },
+    "shippingDelivery": {
+      "title": "7. Shipping and Delivery",
+      "description": "We will make every effort to ship products within the timeframes indicated on our website. However, shipping times are estimates only and are not guaranteed. We are not responsible for delays that are beyond our control, including delays due to shipping carriers, weather, or other events."
+    },
+    "returnsRefunds": {
+      "title": "8. Returns and Refunds",
+      "description": "Our return and refund policy is outlined in our Shipping & Returns page. By making a purchase, you agree to the terms of that policy. We reserve the right to modify our return and refund policy at any time."
+    },
+    "limitationLiability": {
+      "title": "9. Limitation of Liability",
+      "description": "In no event shall BadmintonShop, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from (i) your access to or use of or inability to access or use the website; (ii) any conduct or content of any third party on the website; (iii) any content obtained from the website; and (iv) unauthorized access, use or alteration of your transmissions or content, whether based on warranty, contract, tort (including negligence) or any other legal theory, whether or not we have been informed of the possibility of such damage."
+    },
+    "indemnification": {
+      "title": "10. Indemnification",
+      "description": "You agree to indemnify, defend and hold harmless BadmintonShop, its parent, subsidiaries, affiliates, partners, officers, directors, agents, contractors, licensors, service providers, subcontractors, suppliers, interns and employees, harmless from any claim or demand, including reasonable attorneys' fees, made by any third-party due to or arising out of your breach of these Terms and Conditions or the documents they incorporate by reference, or your violation of any law or the rights of a third-party."
+    },
+    "severability": {
+      "title": "11. Severability",
+      "description": "In the event that any provision of these Terms and Conditions is determined to be unlawful, void or unenforceable, such provision shall nonetheless be enforceable to the fullest extent permitted by applicable law, and the unenforceable portion shall be deemed to be severed from these Terms and Conditions, such determination shall not affect the validity and enforceability of any other remaining provisions."
+    },
+    "termination": {
+      "title": "12. Termination",
+      "description": "The obligations and liabilities of the parties incurred prior to the termination date shall survive the termination of this agreement for all purposes. These Terms and Conditions are effective unless and until terminated by either you or us. You may terminate these Terms and Conditions at any time by notifying us that you no longer wish to use our Services, or when you cease using our site."
+    },
+    "governingLaw": {
+      "title": "13. Governing Law",
+      "description": "These Terms and Conditions shall be governed by and construed in accordance with the laws of the United States, and you submit to the non-exclusive jurisdiction of the state and federal courts located in the United States for the resolution of any disputes."
+    },
+    "changesToTerms": {
+      "title": "14. Changes to Terms",
+      "description": "We reserve the right, at our sole discretion, to update, change or replace any part of these Terms and Conditions by posting updates and changes to our website. It is your responsibility to check our website periodically for changes. Your continued use of or access to our website following the posting of any changes to these Terms and Conditions constitutes acceptance of those changes."
+    },
+    "contactInfo": {
+      "title": "15. Contact Information",
+      "description": "Questions about the Terms and Conditions should be sent to us at akaisui03@gmail.com."
+    },
+    "footer": {
+      "description": "If you have any questions or concerns about our terms and conditions, please don't hesitate to contact us.",
+      "contactButton": "Contact Us"
+    }
+  },
+  "news": {
+    "title": "Latest News",
+    "emptyMessage": "No news available at the moment",
+    "readMore": "Read more",
+    "publishedOn": "Published on",
+    "author": "Author",
+    "viewCount": "views",
+    "categories": "Categories",
+    "relatedNews": "Related News",
+    "pageTitle": "News",
+    "pageDescription": "Stay updated with the latest news about badminton and sports",
+    "searchPlaceholder": "Search news...",
+    "noSearchResults": "No news found matching your search",
+    "backToHome": "Back to home"
+  },
+  "faqs": {
+    "title": "Frequently Asked Questions",
+    "description": "Find answers to common questions about products, shipping, returns and more.",
+    "searchPlaceholder": "Search for answers...",
+    "categoriesTitle": "Categories",
+    "categories": {
+      "all": "All FAQs",
+      "account": "Account",
+      "payment": "Payment",
+      "shipping": "Shipping",
+      "returns": "Returns & Refunds",
+      "products": "Products",
+      "support": "Customer Support"
+    },
+    "noResults": {
+      "title": "No results found",
+      "message": "Try different search terms or categories",
+      "resetButton": "Reset filters"
+    },
+    "questions": {
+      "createAccount": {
+        "question": "How do I create an account?",
+        "answer": "To create an account, click the \"Sign Up\" button in the top right corner of the page. Fill in your information including name, email address, and password. After submitting, you'll receive a verification email. Click the link in the email to verify your account and start shopping."
+      },
+      "forgotPassword": {
+        "question": "I forgot my password. How do I reset it?",
+        "answer": "If you forgot your password, click the \"Login\" button, then select \"Forgot Password\". Enter the email address associated with your account, and we'll send you a password reset link. Follow the instructions in the email to create a new password."
+      },
+      "updateAccount": {
+        "question": "How do I update my account information?",
+        "answer": "To update your account information, log into your account and go to \"My Account\" section. From there, select \"Profile\" or \"Account Settings\" where you can edit personal information, change password, and update preferences."
+      },
+      "paymentMethods": {
+        "question": "What payment methods do you accept?",
+        "answer": "We accept various payment methods including credit/debit cards (Visa, Mastercard, American Express), PayPal, Apple Pay, and Google Pay. All transactions are secure and encrypted to protect your information."
+      },
+      "creditCardSafety": {
+        "question": "Is it safe to use my credit card on your website?",
+        "answer": "Yes, our website uses industry-standard SSL encryption to protect your personal and payment information. We are PCI DSS compliant and never store full credit card details on our servers."
+      },
+      "paymentTiming": {
+        "question": "When will my payment be processed?",
+        "answer": "Your payment will be processed immediately after you place your order. If there's an issue with payment, you'll be notified via email with instructions on how to resolve it."
+      },
+      "deliveryTime": {
+        "question": "How long does it take to receive my order?",
+        "answer": "Standard shipping typically takes 3-5 business days domestically. Express shipping is available for 1-2 business day delivery. International shipping times vary by location, usually 7-14 business days."
+      },
+      "internationalShipping": {
+        "question": "Do you ship internationally?",
+        "answer": "Yes, we ship to most countries worldwide. International shipping rates and times vary by location. You can see available shipping options to your country during checkout."
+      },
+      "orderTracking": {
+        "question": "How can I track my order?",
+        "answer": "Once your order ships, you'll receive a tracking number via email. You can use this number to track your package on our website or the carrier's website. You can also view order status in your account dashboard."
+      },
+      "returnPolicy": {
+        "question": "What is your return policy?",
+        "answer": "We offer a 30-day return policy for most items. Items must be in original condition with tags attached. Some items like personalized products may not be returnable. Return shipping is free for defective items."
+      },
+      "howToReturn": {
+        "question": "How do I return an item?",
+        "answer": "To return an item, log into your account and go to \"Order History\". Find your order and click \"Return Items\". Follow the instructions to generate a return label and send the package back to us."
+      },
+      "refundTiming": {
+        "question": "When will I receive my refund?",
+        "answer": "Refunds are processed within 3-5 business days after we receive your returned item. The refund will appear on your original payment method. Credit card refunds may take additional time depending on your bank."
+      },
+      "priceMatching": {
+        "question": "Do you offer price matching?",
+        "answer": "Yes, we offer price matching for identical items from authorized retailers. Contact our customer service with the competitor's price and product details. Price matching is subject to verification and terms."
+      },
+      "warranty": {
+        "question": "What warranty do you offer on products?",
+        "answer": "Warranty varies by product and manufacturer. Most items come with a manufacturer's warranty ranging from 1-3 years. Extended warranty options may be available at checkout for certain products."
+      },
+      "contactSupport": {
+        "question": "How can I contact customer support?",
+        "answer": "You can contact our customer support team via email at support@badmintonshop.com, phone at +1 (555) 123-4567, or through our live chat feature. Our support hours are Monday-Friday 9AM-6PM EST."
+      }
+    },
+    "stillHaveQuestions": {
+      "title": "Still Have Questions?",
+      "description": "Can't find what you're looking for? Our customer support team is here to help you with any questions or concerns.",
+      "contactButton": "Contact Support"
+    }
+  },
+  "newArrivals": {
+    "title": "New Arrivals",
+    "description": "Discover our latest products and stay ahead of trends with our newest collection.",
+    "badge": "Fresh & Exciting",
+    "seo": {
+      "title": "New Arrivals - Latest Badminton Products",
+      "description": "Discover our latest collection of badminton products and sports equipment",
+      "keywords": "badminton, new arrivals, sports equipment, latest products"
+    },
+    "sort": {
+      "newest": "Newest First",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low", 
+      "popular": "Most Popular",
+      "discount": "Best Discount",
+      "rating": "Highest Rated"
+    },
+    "error": {
+      "title": "Error Loading Products",
+      "message": "We encountered an error while loading the new arrivals. Please try again later."
+    },
+    "empty": {
+      "title": "No new products available", 
+      "message": "Check back soon for new arrivals"
+    },
+    "results": {
+      "showing": "Showing {{showing}} of {{total}} products (Page {{page}} of {{totalPages}})",
+      "noProductsFound": "No products found",
+      "sortPlaceholder": "Sort By"
+    }
+  },
+  "bestSellers": {
+    "title": "Best Sellers",
+    "description": "Discover our most popular products loved by thousands of customers.",
+    "badge": "Customer Favorites",
+    "seo": {
+      "title": "Best Sellers - Top Badminton Products",
+      "description": "Discover the best-selling and highest-rated badminton products",
+      "keywords": "badminton, best sellers, top sports equipment, popular products"
+    },
+    "sort": {
+      "popular": "Most Popular",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "newest": "Newest"
+    },
+    "period": {
+      "week": "This Week",
+      "month": "This Month",
+      "year": "This Year"
+    },
+    "results": {
+      "showing": "Showing {{showing}} of {{total}} best-selling products",
+      "noProductsFound": "No best sellers found",
+      "sortPlaceholder": "Sort By",
+      "soldCount": "{{count}} sold",
+      "orderCount": "{{count}} orders"
+    },
+    "error": {
+      "title": "Error Loading Products",
+      "message": "We encountered an error while loading the best sellers. Please try again later."
+    },
+    "empty": {
+      "title": "No best sellers available",
+      "message": "No sales data available, showing featured products"
+    }
+  },
+  "common": {
+    "tryAgain": "Try Again",
+    "previous": "Previous", 
+    "next": "Next",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "refresh": "Refresh",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "backToTop": "Back to Top"
+  },
+  "trackOrder": {
+    "title": "Track Order",
+    "trackingProgress": "Shipping Progress",
+    "pageDescription": "Track your order status and delivery progress",
+    "searchTitle": "Find your order",
+    "searchSubtitle": "Please enter your order number to start tracking",
+    "orderNumberLabel": "Order Number",
+    "orderNumberPlaceholder": "e.g. ORD-2508-00001",
+    "searchButton": "Track Order",
+    "searching": "Searching...",
+    "orderInfo": {
+      "orderNumber": "Order #{{number}}",
+      "placedOn": "Placed on {{date}}",
+      "trackingNumber": "Tracking Number",
+      "shippingProvider": "Shipping",
+      "defaultShipping": "Internal Delivery",
+      "estimatedDelivery": "Estimated Delivery",
+      "notDetermined": "Not determined yet"
+    },
+    "status": {
+      "pending": "⏳ Pending",
+      "processing": "🔄 Processing", 
+      "shipped": "🚚 Shipped",
+      "delivered": "✅ Delivered",
+      "cancelled": "❌ Cancelled"
+    },
+    "steps": {
+      "preparing": "Preparing for Shipment",
+      "picked_up": "Package Picked Up",
+      "in_transit": "In Transit", 
+      "out_for_delivery": "Out for Delivery",
+      "delivered": "Delivered Successfully"
+    },
+    "stepDescriptions": {
+      "preparing": "Your package is being prepared and will be handed over to the shipping provider",
+      "picked_up": "The shipping provider has received your order",
+      "in_transit": "Your package is being transported",
+      "out_for_delivery": "The shipping provider will deliver your package", 
+      "delivered": "Your package has been successfully delivered"
+    },
+    "stepStatus": {
+      "pending": "Pending",
+      "completed": "Completed",
+      "delayed": "Delayed",
+      "failed": "Failed",
+      "on_hold": "On Hold"
+    },
+    "location": "Location",
+    "updating": "Updating",
+    "error": {
+      "notFound": "Order information not found. Please check your order number.",
+      "loadFailed": "Unable to load order information. Please try again later."
+    },
+    "support": {
+      "title": "Need Help?",
+      "description": "If you're having trouble tracking your order or have questions about delivery, our customer support team is ready to help you.",
+      "email": {
+        "title": "Email",
+        "description": "Send us an email",
+        "address": "akaisui03@gmail.com"
+      },
+      "phone": {
+        "title": "Phone", 
+        "description": "Call our support hotline",
+        "number": "+84 365 907 475"
+      }
+    },
+    "actions": {
+      "trackAnother": "Track Another Order",
+      "contactSupport": "Contact Support",
+      "viewOrderDetails": "View Order Details"
+    }
+  }
+}

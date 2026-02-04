@@ -1,0 +1,526 @@
+import React, { useState, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
+import { useSearchParams } from 'react-router-dom';
+import Button from '@/components/common/Button';
+import Badge from '@/components/common/Badge';
+import { formatPrice } from '@/utils/format';
+import {
+  useGetAllOrdersForTrackingQuery,
+  useUpdateTrackingStepMutation,
+  useInitializeOrderTrackingMutation,
+} from '@/services/trackingApi';
+import { toast } from '@/utils/toast';
+import PermissionWrapper from '@/components/common/PermissionWrapper';
+
+interface Order {
+  id: string;
+  number: string;
+  status: string;
+  total: number;
+  createdAt: string;
+  trackingSteps?: TrackingStep[];
+  User?: {
+    firstName: string;
+    lastName: string;
+    email: string;
+  };
+}
+
+interface TrackingStep {
+  id: string;
+  stepNumber: number;
+  stepName: string;
+  status: string;
+  completedAt?: string;
+  detail?: TrackingDetail;
+}
+
+interface TrackingDetail {
+  id?: string;
+  location?: string;
+  description?: string;
+  shipperName?: string;
+  shipperPhone?: string;
+  proofImages?: string[];
+  hasIssue?: boolean;
+  issueReason?: string;
+  issueType?: string;
+}
+
+const TrackingManagementPage: React.FC = () => {
+  const { t } = useTranslation();
+  const [searchParams] = useSearchParams();
+  const [selectedOrder, setSelectedOrder] = useState<string | null>(null);
+  const [selectedStep, setSelectedStep] = useState<TrackingStep | null>(null);
+  const [showUpdateModal, setShowUpdateModal] = useState(false);
+  const [currentPage, setCurrentPage] = useState(1);
+  
+  // Get order context from URL parameters
+  const targetOrderId = searchParams.get('orderId');
+  const targetOrderNumber = searchParams.get('orderNumber');
+
+  // Fetch orders with tracking data
+  const {
+    data: ordersResponse,
+    isLoading,
+    isError,
+    refetch,
+  } = useGetAllOrdersForTrackingQuery({ page: currentPage, limit: 10 });
+
+  // Update tracking step mutation
+  const [updateTrackingStep, { isLoading: isUpdating }] = useUpdateTrackingStepMutation();
+
+  // Initialize tracking mutation
+  const [initializeTracking, { isLoading: isInitializing }] = useInitializeOrderTrackingMutation();
+
+  const orders = ordersResponse?.data.orders || [];
+
+  // Auto-select order if targetOrderId is provided
+  useEffect(() => {
+    if (targetOrderId && orders.length > 0) {
+      const targetOrder = orders.find(order => order.id === targetOrderId);
+      if (targetOrder) {
+        setSelectedOrder(targetOrderId);
+      }
+    }
+  }, [targetOrderId, orders]);
+
+  const handleInitializeTracking = async (orderId: string) => {
+    try {
+      await initializeTracking(orderId).unwrap();
+      toast.success('Khởi tạo tracking thành công!');
+      refetch();
+    } catch (error) {
+      console.error('Failed to initialize tracking:', error);
+      toast.error('Không thể khởi tạo tracking. Vui lòng thử lại.');
+    }
+  };
+
+  const stepLabels = {
+    preparing: 'Chuẩn bị vận chuyển',
+    picked_up: 'Lấy hàng thành công',
+    in_transit: 'Đang trên đường giao',
+    out_for_delivery: 'Chuẩn bị giao hàng',
+    delivered: 'Đã giao thành công'
+  };
+
+  const statusLabels = {
+    pending: 'Chờ xử lý',
+    completed: 'Hoàn thành',
+    delayed: 'Chậm trễ',
+    failed: 'Thất bại',
+    on_hold: 'Tạm hoãn'
+  };
+
+  const handleUpdateStep = (step: TrackingStep) => {
+    setSelectedStep(step);
+    setShowUpdateModal(true);
+  };
+
+  const formatDate = (dateString: string) => {
+    return new Date(dateString).toLocaleString('vi-VN');
+  };
+
+  if (isLoading) {
+    return (
+      <div className="p-6">
+        <div className="text-center py-12">
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600 mx-auto"></div>
+          <p className="mt-4 text-neutral-600 dark:text-neutral-400">Đang tải dữ liệu tracking...</p>
+        </div>
+      </div>
+    );
+  }
+
+  if (isError) {
+    return (
+      <div className="p-6">
+        <div className="text-center py-12">
+          <div className="text-red-500 mb-4">
+            <svg className="w-12 h-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 className="text-lg font-semibold text-neutral-900 dark:text-white mb-2">Không thể tải dữ liệu</h3>
+          <p className="text-neutral-600 dark:text-neutral-400 mb-4">Đã xảy ra lỗi khi tải danh sách đơn hàng.</p>
+          <Button onClick={() => refetch()} variant="primary">Thử lại</Button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="p-6">
+      <div className="mb-8">
+        <h1 className="text-3xl font-bold text-neutral-900 dark:text-white mb-2">
+          Quản Lý Tracking Đơn Hàng
+        </h1>
+        <p className="text-neutral-600 dark:text-neutral-400">
+          Cập nhật trạng thái giao hàng cho từng đơn hàng
+        </p>
+        {targetOrderNumber && (
+          <div className="mt-4 p-4 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-lg">
+            <div className="flex items-center space-x-2">
+              <svg className="w-5 h-5 text-blue-600 dark:text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <p className="text-blue-800 dark:text-blue-200">
+                <strong>Đang quản lý tracking cho đơn hàng:</strong> #{targetOrderNumber}
+              </p>
+            </div>
+          </div>
+        )}
+      </div>
+
+      {/* Orders List */}
+      <div className="grid gap-6">
+        {orders.map((order) => (
+          <div
+            key={order.id}
+            className="bg-white dark:bg-neutral-800 rounded-lg shadow-sm border border-neutral-200 dark:border-neutral-700"
+          >
+            {/* Order Header */}
+            <div className="p-6 border-b border-neutral-200 dark:border-neutral-700">
+              <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+                <div>
+                  <div className="flex items-center gap-3 mb-2">
+                    <h3 className="text-xl font-semibold text-neutral-900 dark:text-white">
+                      {order.number}
+                    </h3>
+                    <Badge variant={order.status === 'pending' ? 'warning' : 'info'}>
+                      {order.status}
+                    </Badge>
+                  </div>
+                  <div className="text-sm text-neutral-600 dark:text-neutral-400 space-y-1">
+                    <p>Khách hàng: {order.User?.firstName} {order.User?.lastName}</p>
+                    <p>Email: {order.User?.email}</p>
+                    <p>Ngày đặt: {formatDate(order.createdAt)}</p>
+                  </div>
+                </div>
+                <div className="text-right">
+                  <p className="text-2xl font-bold text-neutral-900 dark:text-white">
+                    {formatPrice(order.total)}
+                  </p>
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={() => setSelectedOrder(selectedOrder === order.id ? null : order.id)}
+                  >
+                    {selectedOrder === order.id ? 'Ẩn Tracking' : 'Xem Tracking'}
+                  </Button>
+                </div>
+              </div>
+            </div>
+
+            {/* Tracking Steps */}
+            {selectedOrder === order.id && (
+              <div className="p-6">
+                <div className="flex items-center justify-between mb-6">
+                  <h4 className="text-lg font-semibold text-neutral-900 dark:text-white">
+                    Trạng Thái Tracking
+                  </h4>
+                  {(!order.trackingSteps || order.trackingSteps.length === 0) && (
+                    <PermissionWrapper resource="tracking" action="create">
+                      <Button
+                        variant="primary"
+                        size="sm"
+                        onClick={() => handleInitializeTracking(order.id)}
+                        disabled={isInitializing}
+                      >
+                        {isInitializing ? 'Đang khởi tạo...' : 'Khởi tạo Tracking'}
+                      </Button>
+                    </PermissionWrapper>
+                  )}
+                </div>
+                
+                <div className="space-y-4">
+                  {order.trackingSteps && order.trackingSteps.length > 0 ? (
+                    order.trackingSteps.map((step, index) => (
+                    <div
+                      key={step.id}
+                      className="flex items-start gap-4 p-4 bg-neutral-50 dark:bg-neutral-700/30 rounded-lg"
+                    >
+                      {/* Step Icon */}
+                      <div className={`w-10 h-10 rounded-full flex items-center justify-center text-white font-semibold ${
+                        step.status === 'completed' ? 'bg-green-500' :
+                        step.status === 'delayed' ? 'bg-yellow-500' :
+                        step.status === 'failed' ? 'bg-red-500' :
+                        'bg-neutral-400'
+                      }`}>
+                        {step.stepNumber}
+                      </div>
+
+                      {/* Step Info */}
+                      <div className="flex-1">
+                        <div className="flex items-center justify-between mb-2">
+                          <h5 className="font-semibold text-neutral-900 dark:text-white">
+                            {stepLabels[step.stepName as keyof typeof stepLabels]}
+                          </h5>
+                          <div className="flex items-center gap-2">
+                            <Badge variant={
+                              step.status === 'completed' ? 'success' :
+                              step.status === 'delayed' ? 'warning' :
+                              step.status === 'failed' ? 'error' : 'default'
+                            }>
+                              {statusLabels[step.status as keyof typeof statusLabels]}
+                            </Badge>
+                            <PermissionWrapper resource="tracking" action="update">
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                onClick={() => handleUpdateStep(step)}
+                              >
+                                Cập nhật
+                              </Button>
+                            </PermissionWrapper>
+                          </div>
+                        </div>
+                        
+                        {step.detail && (
+                          <div className="text-sm text-neutral-600 dark:text-neutral-400 space-y-1">
+                            {step.detail.location && (
+                              <p><strong>Vị trí:</strong> {step.detail.location}</p>
+                            )}
+                            {step.detail.description && (
+                              <p><strong>Mô tả:</strong> {step.detail.description}</p>
+                            )}
+                            {step.completedAt && (
+                              <p><strong>Hoàn thành:</strong> {formatDate(step.completedAt)}</p>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                    ))
+                  ) : (
+                    <div className="text-center py-8">
+                      <p className="text-neutral-500 dark:text-neutral-400 mb-4">
+                        Chưa có tracking cho đơn hàng này
+                      </p>
+                      <p className="text-sm text-neutral-400">
+                        Click "Khởi tạo Tracking" để bắt đầu theo dõi đơn hàng
+                      </p>
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+
+      {/* Update Modal */}
+      {showUpdateModal && selectedStep && (
+        <UpdateTrackingModal
+          step={selectedStep}
+          onClose={() => {
+            setShowUpdateModal(false);
+            setSelectedStep(null);
+          }}
+          onUpdate={() => {
+            refetch(); // Refresh data
+            setShowUpdateModal(false);
+            setSelectedStep(null);
+          }}
+          updateTrackingStep={updateTrackingStep}
+          isUpdating={isUpdating}
+        />
+      )}
+    </div>
+  );
+};
+
+// Update Modal Component
+const UpdateTrackingModal: React.FC<{
+  step: TrackingStep;
+  onClose: () => void;
+  onUpdate: () => void;
+  updateTrackingStep: any;
+  isUpdating: boolean;
+}> = ({ step, onClose, onUpdate, updateTrackingStep, isUpdating }) => {
+  const [status, setStatus] = useState(step.status);
+  const [location, setLocation] = useState(step.detail?.location || '');
+  const [description, setDescription] = useState(step.detail?.description || '');
+  const [shipperName, setShipperName] = useState(step.detail?.shipperName || '');
+  const [shipperPhone, setShipperPhone] = useState(step.detail?.shipperPhone || '');
+  const [hasIssue, setHasIssue] = useState(step.detail?.hasIssue || false);
+  const [issueReason, setIssueReason] = useState(step.detail?.issueReason || '');
+
+  const stepLabels = {
+    preparing: 'Chuẩn bị vận chuyển',
+    picked_up: 'Lấy hàng thành công',
+    in_transit: 'Đang trên đường giao',
+    out_for_delivery: 'Chuẩn bị giao hàng',
+    delivered: 'Đã giao thành công'
+  };
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    try {
+      await updateTrackingStep({
+        stepId: step.id,
+        data: {
+          status,
+          completedAt: status === 'completed' ? new Date().toISOString() : undefined,
+          location,
+          description,
+          shipperName: step.stepName === 'out_for_delivery' ? shipperName : undefined,
+          shipperPhone: step.stepName === 'out_for_delivery' ? shipperPhone : undefined,
+          hasIssue,
+          issueReason: hasIssue ? issueReason : undefined,
+          issueType: hasIssue ? 'other' : undefined,
+        },
+      }).unwrap();
+      
+      toast.success('Cập nhật tracking thành công!');
+      onUpdate();
+    } catch (error) {
+      console.error('Failed to update tracking:', error);
+      toast.error('Không thể cập nhật tracking. Vui lòng thử lại.');
+    }
+  };
+
+  return (
+    <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+      <div className="bg-white dark:bg-neutral-800 rounded-xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+        <div className="p-6">
+          <div className="flex items-center justify-between mb-6">
+            <h3 className="text-xl font-semibold text-neutral-900 dark:text-white">
+              Cập Nhật: {stepLabels[step.stepName as keyof typeof stepLabels]}
+            </h3>
+            <button
+              onClick={onClose}
+              className="text-neutral-400 hover:text-neutral-600 dark:hover:text-neutral-200"
+            >
+              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <form onSubmit={handleSubmit} className="space-y-6">
+            {/* Status */}
+            <div>
+              <label className="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">
+                Trạng thái
+              </label>
+              <select
+                value={status}
+                onChange={(e) => setStatus(e.target.value)}
+                className="w-full px-3 py-2 border border-neutral-300 dark:border-neutral-600 rounded-lg bg-white dark:bg-neutral-700 text-neutral-900 dark:text-white"
+              >
+                <option value="pending">Chờ xử lý</option>
+                <option value="completed">Hoàn thành</option>
+                <option value="delayed">Chậm trễ</option>
+                <option value="failed">Thất bại</option>
+                <option value="on_hold">Tạm hoãn</option>
+              </select>
+            </div>
+
+            {/* Location */}
+            <div>
+              <label className="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">
+                Vị trí hiện tại
+              </label>
+              <input
+                type="text"
+                value={location}
+                onChange={(e) => setLocation(e.target.value)}
+                placeholder="VD: Bưu cục Cái Răng, Cần Thơ"
+                className="w-full px-3 py-2 border border-neutral-300 dark:border-neutral-600 rounded-lg bg-white dark:bg-neutral-700 text-neutral-900 dark:text-white"
+              />
+            </div>
+
+            {/* Description */}
+            <div>
+              <label className="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">
+                Mô tả chi tiết
+              </label>
+              <textarea
+                value={description}
+                onChange={(e) => setDescription(e.target.value)}
+                rows={3}
+                placeholder="Mô tả trạng thái hiện tại của kiện hàng..."
+                className="w-full px-3 py-2 border border-neutral-300 dark:border-neutral-600 rounded-lg bg-white dark:bg-neutral-700 text-neutral-900 dark:text-white"
+              />
+            </div>
+
+            {/* Shipper Info (for step 4) */}
+            {step.stepName === 'out_for_delivery' && (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">
+                    Tên shipper
+                  </label>
+                  <input
+                    type="text"
+                    value={shipperName}
+                    onChange={(e) => setShipperName(e.target.value)}
+                    placeholder="Tên người giao hàng"
+                    className="w-full px-3 py-2 border border-neutral-300 dark:border-neutral-600 rounded-lg bg-white dark:bg-neutral-700 text-neutral-900 dark:text-white"
+                  />
+                </div>
+                <div>
+                  <label className="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">
+                    SĐT shipper
+                  </label>
+                  <input
+                    type="tel"
+                    value={shipperPhone}
+                    onChange={(e) => setShipperPhone(e.target.value)}
+                    placeholder="Số điện thoại"
+                    className="w-full px-3 py-2 border border-neutral-300 dark:border-neutral-600 rounded-lg bg-white dark:bg-neutral-700 text-neutral-900 dark:text-white"
+                  />
+                </div>
+              </div>
+            )}
+
+            {/* Issue Handling */}
+            <div className="border-t pt-4">
+              <div className="flex items-center gap-2 mb-4">
+                <input
+                  type="checkbox"
+                  id="hasIssue"
+                  checked={hasIssue}
+                  onChange={(e) => setHasIssue(e.target.checked)}
+                  className="rounded"
+                />
+                <label htmlFor="hasIssue" className="text-sm font-medium text-neutral-700 dark:text-neutral-300">
+                  Có vấn đề với đơn hàng này
+                </label>
+              </div>
+
+              {hasIssue && (
+                <div>
+                  <label className="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">
+                    Mô tả vấn đề
+                  </label>
+                  <textarea
+                    value={issueReason}
+                    onChange={(e) => setIssueReason(e.target.value)}
+                    rows={3}
+                    placeholder="Mô tả chi tiết vấn đề gặp phải..."
+                    className="w-full px-3 py-2 border border-neutral-300 dark:border-neutral-600 rounded-lg bg-white dark:bg-neutral-700 text-neutral-900 dark:text-white"
+                  />
+                </div>
+              )}
+            </div>
+
+            {/* Actions */}
+            <div className="flex justify-end gap-3 pt-4 border-t">
+              <Button variant="outline" onClick={onClose} disabled={isUpdating}>
+                Hủy
+              </Button>
+              <Button type="submit" variant="primary" disabled={isUpdating}>
+                {isUpdating ? 'Đang cập nhật...' : 'Cập Nhật'}
+              </Button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default TrackingManagementPage;
